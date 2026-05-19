@@ -5,7 +5,7 @@
 **Live demo:** _add Streamlit Cloud URL after deploy_
 **Demo video:** _embed Loom or phone-screen recording here_
 
-## Why this project (and why it's the right "quick win")
+## Motivation
 
 I built this project out of personal necessity while actively job hunting. I wanted a fast, reliable way to analyze my resume's fit against specific job descriptions to instantly identify gaps and tailor my applications. 
 
@@ -30,7 +30,7 @@ JD textarea --> jd_text --> combined prompt ----+
                               Streamlit cards (score / strengths / gaps / rewrites)
 ```
 
-That's the whole thing. ~250 lines including UI.
+The entire application is lightweight, consisting of approximately 250 lines of code.
 
 ## Setup
 
@@ -60,7 +60,7 @@ Open http://localhost:8501. Upload a resume PDF + paste a JD → click "Analyze 
 
 Paste the sample JD into the JD textarea, paste the sample resume text into the "Pasted resume" fallback area, and click Analyze. You should see a high match score (~85+) with evidence-backed strengths.
 
-## The prompt (this IS the product)
+## Prompt Design
 
 See `SYSTEM_PROMPT` and the schema instruction in [`app.py`](app.py). Notes on the design:
 
@@ -79,7 +79,7 @@ See `SYSTEM_PROMPT` and the schema instruction in [`app.py`](app.py). Notes on t
 | Validation | Pydantic v2 | Catches schema drift |
 | Deploy | Streamlit Community Cloud | Free, GitHub-integrated |
 
-**No vector DB. No agent. No RAG.** That discipline is the message.
+The architecture strictly avoids unnecessary complexity (**no vector databases, no agents, no RAG**), relying entirely on prompt engineering and structured generation to solve the core problem efficiently.
 
 ## Limitations
 
