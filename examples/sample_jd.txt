@@ -1,0 +1,32 @@
+Role: GenAI / LLM Application Engineer (Fresher / 0-1 year)
+Location: Bangalore / Remote-India
+Team: Applied AI
+
+About the role
+We are looking for a junior engineer to help us build production GenAI applications
+for SMB clients across e-commerce, fintech, and SaaS. You will work primarily on
+RAG pipelines, smart document search, and LLM-integrated business workflows.
+
+What you will do
+- Build retrieval-augmented generation pipelines over client documents (PDFs, web docs, knowledge bases)
+- Integrate large-language models into client applications through APIs
+- Design and tune prompts; evaluate retrieval quality with appropriate metrics
+- Work on agentic / tool-using workflows where the LLM coordinates multiple actions
+- Deploy and maintain small services on Render, Railway, or Streamlit Cloud
+- Write clean Python, instrument cost and latency, ship demoable prototypes weekly
+
+What we are looking for
+- Strong Python (3.10+) fundamentals
+- Hands-on experience building at least one end-to-end RAG system
+- Familiarity with embeddings, vector stores (Qdrant, Pinecone, or pgvector)
+- OpenAI / Anthropic API usage including streaming and tool calling / function calling
+- Ability to evaluate model outputs honestly (eval datasets, faithfulness scoring)
+- Comfort with hybrid retrieval (BM25 + dense) and rerankers is a plus
+- Git hygiene; ability to ship deployed demos
+- Willingness to talk to clients and translate ambiguous asks into prototypes
+
+Nice to have
+- LangChain or LlamaIndex experience
+- Knowledge of cost optimization for LLM workloads
+- Experience with Shopify or Indian fintech (Razorpay, Zerodha) ecosystems
+- Prior personal projects with public links / demos

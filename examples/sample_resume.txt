@@ -1,0 +1,47 @@
+A. Candidate — Junior AI Engineer
+Bangalore, India  |  candidate@example.com  |  github.com/example  |  linkedin.com/in/example
+
+SUMMARY
+Recent B.Tech (CSE) graduate with hands-on GenAI project portfolio. Built three deployed
+LLM applications spanning RAG, agentic tool use, and structured-output micro-tools.
+Comfortable with Python, OpenAI/Anthropic SDKs, Qdrant, Streamlit, and cost-conscious LLM
+engineering. Looking for a full-time junior-engineer role at a team shipping real
+GenAI products to clients.
+
+EDUCATION
+B.Tech, Computer Science Engineering
+University of Example  |  2022 - 2026
+Relevant coursework: Machine Learning, NLP, Information Retrieval, Distributed Systems.
+
+PROJECTS
+RazorpayDocs Assistant — RAG over Razorpay developer docs   (github.com/example/razorpay-rag)
+- Built end-to-end hybrid-retrieval RAG (BM25 + dense embeddings, RRF fusion, bge-reranker-base)
+  serving questions over ~80 scraped pages of Razorpay developer documentation.
+- Wrote a 20-question evaluation suite with manual ground truth + GPT-4o-as-judge faithfulness.
+  Retrieval Recall@5 improved from 60% (vector only) to 90% (hybrid + rerank).
+- Streaming Streamlit UI with inline source citations and per-query INR cost display (~₹0.04/query).
+- Deployed live on Render with Qdrant Cloud free tier.
+
+ShopAssist — Agentic Shopify-style support chatbot    (github.com/example/shopassist)
+- Designed five Pydantic-validated tools (search, details, order status, shipping, escalation)
+  and orchestrated them via OpenAI tool calling with a deliberate while-loop agent.
+- Built a two-column Streamlit UI with a live tool-call trace panel that exposes the agent's
+  reasoning to stakeholders.
+- Documented 5 reproducible demo flows covering tool use, graceful escalation, and out-of-scope refusal.
+
+JD Match — Resume vs. JD scorer    (github.com/example/jd-match)
+- Single-page Streamlit app that returns a structured fit score, strength/gap analysis,
+  and 3 evidence-backed bullet rewrites in under 10 seconds.
+- Iterated prompt design: forced the model to quote evidence verbatim to ground the output.
+- Deployed on Streamlit Community Cloud.
+
+SKILLS
+Languages       Python, SQL, JavaScript
+LLM stack       OpenAI SDK, Anthropic SDK, LangChain text-splitters, Pydantic, tiktoken
+Retrieval       Qdrant, pgvector, rank-bm25, sentence-transformers (bge-reranker)
+Frameworks      Streamlit, FastAPI
+Tooling         Git, Docker, Render, Streamlit Cloud, Hugging Face Spaces
+Eval            LLM-as-judge, Recall@K, hand-crafted golden sets
+
+INTERESTS
+Production GenAI for SMBs, evaluation methodology, prompt design.
